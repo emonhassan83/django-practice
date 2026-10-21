@@ -18,8 +18,6 @@ db.sqlite3-journal
 *.log
 
 # Environment variables & secrets
-.env
-.env.*
 *.env
 !.env.example
 
@@ -27,7 +25,6 @@ db.sqlite3-journal
 node_modules/
 
 # IDE / Editor files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -41,3 +38,4 @@ htmlcov/
 dist/
 build/
 branch_structure.json
+config.bat
